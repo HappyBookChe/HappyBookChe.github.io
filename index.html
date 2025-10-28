@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我 | 个人介绍</title>
+  <!-- 引入Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 引入Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  
+  <!-- 配置Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#3B82F6',
+            secondary: '#10B981',
+            accent: '#F59E0B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  
+  <!-- 自定义样式 -->
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .card-hover {
+        @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+      }
+      .text-gradient {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- 页面标题 -->
+    <header class="text-center mb-10">
+      <h1 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-gradient mb-2">你好，很高兴认识你！</h1>
+      <p class="text-gray-600 max-w-lg mx-auto">这是我的简单介绍，希望能让你快速了解我 😊</p>
+    </header>
+    
+    <!-- 主要内容区 -->
+    <main class="bg-white rounded-2xl shadow-md overflow-hidden">
+      <!-- 个人信息头部 -->
+      <div class="relative">
+        <div class="h-32 bg-gradient-to-r from-primary/20 to-secondary/20"></div>
+        <div class="absolute left-6 md:left-10 -bottom-0">
+          <div class="w-32 h-32 rounded-full border-4 border-white overflow-hidden shadow-md">
+            <img src="https://cdn.luogu.com.cn/upload/image_hosting/d5ohwv9x.png" alt="个人头像" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="pt-20 pb-6 px-6 md:px-10">
+          <div class="ml-40 md:ml-44">
+            <h2 class="text-2xl md:text-3xl font-bold mb-1">车俊希</h2>
+            <p class="text-gray-600 flex items-center">
+              <i class="fa fa-map-marker mr-2 text-primary"></i>
+              现居 北京
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 个人简介 -->
+      <div class="px-6 md:px-10 pb-6">
+        <p class="text-gray-700 leading-relaxed">
+          你好呀！我是车俊希，喜欢玩我的世界，编程，或者瞎搞一些网络产品。
+        </p>
+      </div>
+      
+      <!-- 兴趣爱好区 -->
+      <div class="px-6 md:px-10 py-6 border-t border-gray-100">
+        <h3 class="text-xl font-semibold mb-4 flex items-center">
+          <i class="fa fa-heart text-accent mr-2"></i>
+          我的兴趣爱好
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div class="bg-gray-50 p-4 rounded-lg card-hover">
+            <div class="text-primary text-xl mb-2"><i class="fa fa-film"></i></div>
+            <h4 class="font-medium">玩我的世界</h4>
+            <p class="text-sm text-gray-600 mt-1">尤其喜欢和朋友一起玩</p>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg card-hover">
+            <div class="text-primary text-xl mb-2"><i class="fa fa-tree"></i></div>
+            <h4 class="font-medium">周末吃大餐</h4>
+            <p class="text-sm text-gray-600 mt-1">已征服25座餐厅</p>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg card-hover">
+            <div class="text-primary text-xl mb-2"><i class="fa fa-book"></i></div>
+            <h4 class="font-medium">读小说</h4>
+            <p class="text-sm text-gray-600 mt-1">好玩的书基本都看过</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 近期动态 -->
+      <div class="px-6 md:px-10 py-6 border-t border-gray-100">
+        <h3 class="text-xl font-semibold mb-4 flex items-center">
+          <i class="fa fa-star text-accent mr-2"></i>
+          最近在做的事
+        </h3>
+        <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-primary">
+          <p class="flex items-start">
+            <i class="fa fa-video-camera text-primary mt-1 mr-3"></i>
+            <span>正在学习更好的视频剪辑，打算把录制的游戏过程拍成有趣的视频，目前已经掌握一些的关键帧技巧 ✨</span>
+          </p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-lg border-l-4 border-secondary mt-3">
+          <p class="flex items-start">
+            <i class="	fa fa-steam-square text-secondary mt-1 mr-3"></i>
+            <span>超想和别人玩我的世界！（国际基岩版）</span>
+          </p>
+        </div>
+      </div>
+      
+      <!-- 社交互动区 -->
+      <div class="px-6 md:px-10 py-6 border-t border-gray-100 bg-gray-50">
+        <h3 class="text-xl font-semibold mb-4 text-center">想认识更多有趣的朋友</h3>
+        <div class="flex flex-wrap justify-center gap-4">
+          <button class="px-6 py-2 bg-primary text-white rounded-full flex items-center hover:bg-primary/90 transition-colors">
+            <i class="fa fa-handshake-o mr-2"></i> 加个好友
+          </button>
+          <button class="px-6 py-2 bg-white border border-gray-300 rounded-full flex items-center hover:bg-gray-100 transition-colors">
+            <i class="fa fa-comment mr-2 text-gray-600"></i> 聊聊天
+          </button>
+          <button class="px-6 py-2 bg-white border border-gray-300 rounded-full flex items-center hover:bg-gray-100 transition-colors">
+            <i class="fa fa-share-alt mr-2 text-gray-600"></i> 分享
+          </button>
+        </div>
+        
+        <div class="mt-6 text-center">
+          <p class="text-gray-600 mb-3">我的社交账号</p>
+          <div class="flex justify-center gap-4 text-xl">
+            <a href="#" class="text-gray-500 hover:text-primary transition-colors"><i class="fa fa-weixin"></i></a>
+            <a href="#" class="text-gray-500 hover:text-primary transition-colors"><i class="fa fa-weibo"></i></a>
+            <a href="#" class="text-gray-500 hover:text-primary transition-colors"><i class="fa fa-instagram"></i></a>
+            <a href="#" class="text-gray-500 hover:text-primary transition-colors"><i class="fa fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+    </main>
+    
+    <!-- 页脚 -->
+    <footer class="text-center mt-8 text-gray-500 text-sm">
+      <p>最后更新：2025年10月28日</p>
+    </footer>
+  </div>
+  
+  <!-- 简单交互脚本 -->
+  <script>
+    // 为按钮添加点击效果
+    document.querySelectorAll('button').forEach(button => {
+      button.addEventListener('click', function() {
+        if (this.textContent.includes('加个好友')) {
+          alert('很高兴认识你！我的微信号是：e我忘了');
+        } else if (this.textContent.includes('聊聊天')) {
+          alert('可以聊聊你最近喜欢的游戏哦~');
+        } else if (this.textContent.includes('分享')) {
+          alert('还没有……');
+        }
+      });
+    });
+    
+    // 头像悬停效果
+    const avatar = document.querySelector('.rounded-full.overflow-hidden');
+    avatar.addEventListener('mouseenter', function() {
+      this.querySelector('img').classList.add('scale-110', 'transition-transform', 'duration-500');
+    });
+    avatar.addEventListener('mouseleave', function() {
+      this.querySelector('img').classList.remove('scale-110');
+    });
+  </script>
+</body>
+</html>
